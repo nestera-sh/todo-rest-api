@@ -1,0 +1,30 @@
+# Build output
+target/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# VCS
+.git/
+.gitignore
+.gitattributes
+
+# Secrets / env
+.env
+.env.*
+!.env.example
+
+# OS / misc
+.DS_Store
+Thumbs.db
+*.log
+logs/
+
+# Docker
+Dockerfile
+.dockerignore
+docker-compose*.yml

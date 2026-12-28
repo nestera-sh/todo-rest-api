@@ -27,7 +27,7 @@ public class ChecklistService {
 
     public List<Task> findAllSorted() {
 
-        return taskRepository.findAllByOrderByIsDoneAsc();
+        return taskRepository.findAllByOrderByDoneAsc();
     }
 
 
@@ -50,7 +50,7 @@ public class ChecklistService {
     }
 
     public void markAsDone(Task task) {
-        task.setDone(!task.getIsDone());
+        task.setDone(!task.getDone());
         taskRepository.save(task);
     }
 }

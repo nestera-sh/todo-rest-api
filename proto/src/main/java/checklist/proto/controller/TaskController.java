@@ -48,7 +48,7 @@ public class TaskController {
         Task newTask = taskService.findById(id);
         newTask.setTitle(task.getTitle());
         newTask.setComment(task.getComment());
-        newTask.setDone(task.getIsDone());
+        newTask.setDone(!task.getDone());
         return taskService.saveTask(newTask);
 
     }

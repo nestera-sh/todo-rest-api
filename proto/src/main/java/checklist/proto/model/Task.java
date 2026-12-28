@@ -20,12 +20,9 @@ public class Task {
     private String title;
     private String comment;
 
-    @JsonProperty("done")
-    private Boolean isDone = false;
 
-    public void setDone(Boolean done) {
-        isDone = done;
-    }
+    private Boolean done = false;
+
 
     //геттеров сеттеров нет т.к. используем lombok
 }
